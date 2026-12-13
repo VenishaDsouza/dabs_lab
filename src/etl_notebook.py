@@ -1,9 +1,9 @@
-print(“Starting ETL Pipeline...”)
+print("Starting ETL Pipeline...")
 
-print(“Extracting data from source...”)
+print("Extracting data from source...")
 
 # Simulate data extraction
-print(“Transforming data...”)
+print("Transforming data...")
 
 # Simulate transformation
-print(“Pipeline completed successfully via DABs and GitHub Actions!”)
+print("Pipeline completed successfully via DABs and GitHub Actions!")
